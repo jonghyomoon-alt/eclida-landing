@@ -228,9 +228,9 @@
   .card:hover{transform:translateY(-4px);box-shadow:0 30px 50px -40px rgba(22,33,30,.75)}
   .card .thumb{
     background:#e9edef;
-    display:flex;align-items:center;justify-content:center;padding:0;
+    display:block;padding:0;overflow:hidden;
   }
-  .card .thumb img{width:100%;height:250px;object-fit:cover;object-position:center 42%}
+  .card .thumb img{width:100%;height:auto;display:block}
   .card .body{padding:24px 24px 26px;display:flex;flex-direction:column;flex:1}
   .tag{
     display:inline-flex;align-items:center;gap:6px;align-self:flex-start;
@@ -263,7 +263,7 @@
     flex:0 0 124px;background:#e9edef;border-radius:16px;overflow:hidden;
     display:flex;align-items:center;justify-content:center;
   }
-  .routine-card .pic img{width:100%;height:124px;object-fit:cover;object-position:center 42%}
+  .routine-card .pic img{width:100%;height:100%;object-fit:cover}
   .routine-card h3{font-size:16px;font-weight:600;margin-bottom:4px}
   .routine-card .when{font-size:11.5px;letter-spacing:.16em;color:var(--pine);text-transform:uppercase;margin-bottom:8px}
   .routine-card p{font-size:13.5px;color:var(--body)}
