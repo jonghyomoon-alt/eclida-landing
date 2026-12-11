@@ -143,24 +143,23 @@
   }
   .hero-visual{position:relative;display:flex;justify-content:center}
   .hero-visual .frame{
-    position:relative;border-radius:200px 200px 28px 28px;
-    background:linear-gradient(160deg,#f1ece2 0%, #e6eee9 100%);
-    padding:34px 26px 0;width:min(100%,420px);
-    box-shadow:0 40px 70px -50px rgba(22,33,30,.55);
+    position:relative;border-radius:26px;overflow:hidden;
+    width:min(100%,430px);
+    box-shadow:0 40px 70px -46px rgba(22,33,30,.65);
   }
-  .hero-visual img{width:100%;filter:drop-shadow(0 18px 26px rgba(22,33,30,.10))}
+  .hero-visual img{width:100%;display:block}
   .badge-float{
-    position:absolute;top:24px;left:-6px;background:#fff;border:1px solid var(--line);
+    position:absolute;z-index:3;top:22px;left:-10px;background:#fff;border:1px solid var(--line);
     border-radius:14px;padding:10px 14px;font-size:11.5px;color:var(--pine);
-    letter-spacing:.06em;box-shadow:0 12px 24px -18px rgba(22,33,30,.6);
+    letter-spacing:.06em;box-shadow:0 14px 26px -16px rgba(22,33,30,.55);
   }
   .badge-float b{display:block;font-size:15px;color:var(--ink);letter-spacing:-.01em;font-weight:600}
-  .badge-float.right{left:auto;right:-6px;top:auto;bottom:34px;text-align:right}
+  .badge-float.right{left:auto;right:-10px;top:auto;bottom:30px;text-align:right}
   @media (max-width:860px){
     .hero{padding:40px 0 56px}
     .hero-grid{grid-template-columns:1fr;gap:36px}
     .hero-visual{order:-1}
-    .hero-visual .frame{width:min(100%,330px);padding:22px 18px 0;border-radius:150px 150px 24px 24px}
+    .hero-visual .frame{width:min(100%,340px);border-radius:22px}
     .badge-float{top:14px;left:-2px;padding:8px 11px;font-size:10.5px}
     .badge-float.right{bottom:20px}
   }
@@ -228,11 +227,10 @@
   }
   .card:hover{transform:translateY(-4px);box-shadow:0 30px 50px -40px rgba(22,33,30,.75)}
   .card .thumb{
-    background:linear-gradient(165deg,#f7f4ee,#e9f0ec);
-    display:flex;align-items:center;justify-content:center;padding:26px;
-    min-height:250px;
+    background:#e9edef;
+    display:flex;align-items:center;justify-content:center;padding:0;
   }
-  .card .thumb img{max-height:232px;width:auto;filter:drop-shadow(0 14px 20px rgba(22,33,30,.12))}
+  .card .thumb img{width:100%;height:250px;object-fit:cover;object-position:center 42%}
   .card .body{padding:24px 24px 26px;display:flex;flex-direction:column;flex:1}
   .tag{
     display:inline-flex;align-items:center;gap:6px;align-self:flex-start;
@@ -262,18 +260,18 @@
     padding:30px;display:flex;gap:24px;align-items:center;
   }
   .routine-card .pic{
-    flex:0 0 128px;background:linear-gradient(165deg,#f7f4ee,#e9f0ec);
-    border-radius:18px;padding:14px;display:flex;align-items:center;justify-content:center;
+    flex:0 0 124px;background:#e9edef;border-radius:16px;overflow:hidden;
+    display:flex;align-items:center;justify-content:center;
   }
-  .routine-card .pic img{max-height:150px}
+  .routine-card .pic img{width:100%;height:124px;object-fit:cover;object-position:center 42%}
   .routine-card h3{font-size:16px;font-weight:600;margin-bottom:4px}
   .routine-card .when{font-size:11.5px;letter-spacing:.16em;color:var(--pine);text-transform:uppercase;margin-bottom:8px}
   .routine-card p{font-size:13.5px;color:var(--body)}
   @media (max-width:900px){
     .routine{grid-template-columns:1fr}
     .routine-card{padding:22px;gap:18px}
-    .routine-card .pic{flex-basis:104px}
-    .routine-card .pic img{max-height:120px}
+    .routine-card .pic{flex-basis:100px}
+    .routine-card .pic img{height:100px}
   }
 
   /* ---------- brand ---------- */
@@ -377,7 +375,7 @@
         </p>
         <div class="btn-row">
           <a class="btn btn-primary" href="https://smartstore.naver.com/eclida_kr/products/12556825516" target="_blank" rel="noopener">올인원 선크림 구매하기</a>
-          <a class="btn btn-ghost" href="https://m.smartstore.naver.com/eclida_kr/products/13930149119" target="_blank" rel="noopener">올인원 세트 특가</a>
+          <a class="btn btn-ghost" href="https://smartstore.naver.com/eclida_kr" target="_blank" rel="noopener">올인원 세트 보기</a>
         </div>
         <div class="hero-meta">
           <span><i></i>SPF 50+ / PA++++</span>
@@ -463,7 +461,7 @@
               <li>다음 날 아침까지 편안한 사용감</li>
             </ul>
             <div class="cta">
-              <a class="btn btn-ghost" href="https://m.smartstore.naver.com/eclida_kr/products/13930149119" target="_blank" rel="noopener">세트로 구매하기</a>
+              <a class="btn btn-ghost" href="https://smartstore.naver.com/eclida_kr" target="_blank" rel="noopener">스마트스토어에서 보기</a>
             </div>
           </div>
         </article>
@@ -477,11 +475,11 @@
             <ul>
               <li>아침 선크림 + 밤 에센스 2종 구성</li>
               <li>하루 두 번, 두 제품으로 끝내는 케어</li>
-              <li>세트 특가로 만나보세요</li>
+              <li>아침·밤 루틴을 한 번에 준비</li>
               <li>대한민국 제조</li>
             </ul>
             <div class="cta">
-              <a class="btn btn-primary" href="https://m.smartstore.naver.com/eclida_kr/products/13930149119" target="_blank" rel="noopener">세트 특가로 구매</a>
+              <a class="btn btn-primary" href="https://smartstore.naver.com/eclida_kr" target="_blank" rel="noopener">세트 구매하기</a>
             </div>
           </div>
         </article>
@@ -569,7 +567,7 @@
       <p>리얼원 에클리다와 함께라면 매일의 스킨케어가 훨씬 간단해집니다.</p>
       <div class="btn-row">
         <a class="btn btn-primary" href="https://smartstore.naver.com/eclida_kr/products/12556825516" target="_blank" rel="noopener">올인원 선크림 구매하기</a>
-        <a class="btn btn-ghost" href="https://m.smartstore.naver.com/eclida_kr/products/13930149119" target="_blank" rel="noopener">올인원 세트 특가 보기</a>
+        <a class="btn btn-ghost" href="https://smartstore.naver.com/eclida_kr" target="_blank" rel="noopener">올인원 세트 보기</a>
       </div>
     </div>
   </section>
@@ -586,7 +584,7 @@
       <div>
         <a href="https://m.smartstore.naver.com/eclida_kr" target="_blank" rel="noopener">공식 스마트스토어</a><br>
         <a href="https://smartstore.naver.com/eclida_kr/products/12556825516" target="_blank" rel="noopener">데일리 올인원 선크림</a><br>
-        <a href="https://m.smartstore.naver.com/eclida_kr/products/13930149119" target="_blank" rel="noopener">올인원 세트</a>
+        <a href="https://smartstore.naver.com/eclida_kr" target="_blank" rel="noopener">올인원 세트</a>
       </div>
     </div>
     <div class="biz">
@@ -650,7 +648,7 @@
         "brand": { "@type": "Brand", "name": "에클리다" },
         "image": "https://www.eclida.com/images/eclida-night.png",
         "description": "미백·주름개선 2중 기능성 나이트 올인원 에센스. 잠들기 전 한 번으로 끝나는 밤 케어. 대한민국 제조.",
-        "url": "https://m.smartstore.naver.com/eclida_kr/products/13930149119"
+        "url": "https://smartstore.naver.com/eclida_kr"
       }
     },
     {
@@ -662,7 +660,7 @@
         "brand": { "@type": "Brand", "name": "에클리다" },
         "image": "https://www.eclida.com/images/eclida-set.png",
         "description": "아침용 데일리 올인원 선크림과 밤용 나이트 올인원 에센스로 구성된 2종 세트. 하루 두 번 두 단계로 끝나는 올인원 케어.",
-        "url": "https://m.smartstore.naver.com/eclida_kr/products/13930149119"
+        "url": "https://smartstore.naver.com/eclida_kr"
       }
     }
   ]
